@@ -3,7 +3,7 @@
 
 [📄 View Storytelling Household Electricity Report](./Storytelling%20household%20electricity.pdf)
 
-
+[▶ Watch Screen Recording](./Screen%20Recording%202026-11-25%20204044.mp4)
 
 ## 🎥 Screen Recording
 
