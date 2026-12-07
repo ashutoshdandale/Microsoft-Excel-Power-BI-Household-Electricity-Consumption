@@ -1,4 +1,4 @@
-# Microsoft Excel-Power BI-Household-Electricity-Consumption
+# Microsoft-Excel-Power-BI-Household-Electricity-Consumption
 
 # Project stracture
 
