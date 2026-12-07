@@ -17,4 +17,54 @@
 ## This project analyzes household electricity consumption and electricity bills using data analysis and Power BI. It explores household energy usage, peak-hour consumption, temperature ## patterns, and the impact of air conditioning on electricity consumption.
 
 
+
+# Project Objectives
+
+## Analyze household electricity consumption.
+
+## Compare electricity usage between AC and non-AC households.
+
+## Identify peak-hour consumption patterns.
+
+## Examine the relationship between temperature and energy usage.
+
+## Create an interactive Power BI dashboard.
+
+## Present key findings through data storytelling
+
+
+
+#Tools & Technologies
+
+## Microsoft Excel
+
+## Power BI
+
+## Power Query
+
+## DAX
+
+## Python (if used)
+
+
+# Dashboard Preview
 <img src="./Screenshot%202026-12-07%20153640.png" alt="Project Screenshot" width="700">
+
+# Key Findings
+
+## Compared electricity consumption between AC and non-AC households.
+
+## Analyzed peak-hour electricity usage.
+
+## Explored household energy consumption and temperature patterns.
+
+## Identified differences in electricity consumption across household groups.
+
+
+#Conclusion
+
+## The project provides insights into household electricity consumption and billing patterns. The interactive Power BI dashboard helps users understand energy usage and explore factors ##associated with higher electricity consumption.
+
+# Author
+
+## Data Analytics Project | Household Electricity Bill Analysis
