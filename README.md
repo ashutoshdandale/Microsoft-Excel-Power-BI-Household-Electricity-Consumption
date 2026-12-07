@@ -1,7 +1,6 @@
 # Microsoft-Excel-Power-BI-Household-Electricity-Consumption
 
 # Project stracture
-## 📄 Household Electricity Consumption Report
 
 ## [📥 Real world problem solutionHousehold Electricity Consumption/ Download PDF](./housedold_consuption.pdf)
 ## [📥 Analysis Report / Download Analysis PDF](./analysis.pdf)
