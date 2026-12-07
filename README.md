@@ -7,9 +7,8 @@
 
 ## 🎥 Screen Recording
 
-Click below to view the project demonstration.
-click view 
-**Download:** Open the video and use the download option in the video player, if available.
-
-
+Click recording link
+→ Click “View raw”
+→ Download the video.
+click inside a download
 <img src="./Screenshot%202026-12-07%20153640.png" alt="Project Screenshot" width="700">
