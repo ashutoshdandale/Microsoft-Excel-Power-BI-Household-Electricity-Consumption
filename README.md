@@ -34,7 +34,7 @@
 
 
 
-#Tools & Technologies
+# Tools & Technologies
 
 ## Microsoft Excel
 
@@ -61,7 +61,7 @@
 ## Identified differences in electricity consumption across household groups.
 
 
-#Conclusion
+# Conclusion
 
 ## The project provides insights into household electricity consumption and billing patterns. The interactive Power BI dashboard helps users understand energy usage and explore factors ##associated with higher electricity consumption.
 
