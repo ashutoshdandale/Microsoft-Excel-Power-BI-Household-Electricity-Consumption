@@ -1,4 +1,4 @@
 # Microsoft-Excel-Power-BI-Household-Electricity-Consumption
 
 
-"C:\Users\ashut\Documents\household_storytelling.pdf"
+[📥 Download Household Storytelling Report](./household_storytelling.pdf)
